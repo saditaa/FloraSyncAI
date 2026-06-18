@@ -1,0 +1,6 @@
+{
+  "name": "Identifikasi & Perawatan Tanaman",
+  "description": "Identifikasi jenis tanaman, baca panduan perawatan, dan diagnosis hama serta kesehatan tanaman menggunakan kecerdasan buatan (AI).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
